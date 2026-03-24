@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259" height="482.014" viewBox="0 0 259 482.014">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_57" data-name="Rectangle 57" width="259" height="482.014" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <rect id="Rectangle_55" data-name="Rectangle 55" width="259" height="482.018" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path id="Path_7492" data-name="Path 7492" d="M222.345,396.5,0,482.016V112.866A57.178,57.178,0,0,1,36.655,59.495L181.293,3.865C218.745-10.542,259,17.105,259,57.236V343.127A57.182,57.182,0,0,1,222.345,396.5" transform="translate(0 0.001)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_98" data-name="Group 98" opacity="0.1">
+    <g id="Group_97" data-name="Group 97" clip-path="url(#clip-path)">
+      <g id="Group_96" data-name="Group 96">
+        <g id="Group_95" data-name="Group 95" clip-path="url(#clip-path)">
+          <g id="Group_94" data-name="Group 94" transform="translate(0 -0.004)" style="isolation: isolate">
+            <g id="Group_93" data-name="Group 93">
+              <g id="Group_92" data-name="Group 92" clip-path="url(#clip-path-3)">
+                <g id="Group_91" data-name="Group 91" opacity="0.5">
+                  <g id="Group_90" data-name="Group 90">
+                    <g id="Group_89" data-name="Group 89" clip-path="url(#clip-path-3)">
+                      <g id="Group_88" data-name="Group 88" transform="translate(0 0.001)">
+                        <g id="Group_87" data-name="Group 87" clip-path="url(#clip-path-5)">
+                          <image id="Rectangle_53" data-name="Rectangle 53" width="259.475" height="493.369" transform="translate(0 -11.352)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEcAAACHCAYAAABEWESrAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAE0SURBVHhe7dAxDoQwDABBw/+rezHQ0GUvop6RLFtRqj1m5nfPec9zf9k7f1Z792137/z5t9/7OVgQJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGCOEGcIE4QJ4gTxAniBHGWZi7DkgIMO5KVIgAAAABJRU5ErkJggg=="/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
